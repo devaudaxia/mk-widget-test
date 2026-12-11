@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Race weekend · MapKing widget test host (Freedom 250, iPad)</title>
+    <meta name="robots" content="noindex, nofollow" />
+    <style>
+      :root {
+        --ink: #1b2430;
+        --muted: #5a6474;
+        --line: #e4e7ec;
+        --bg: #fbfaf7;
+        --accent: #a3262a;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        font:
+          16px/1.6 Georgia,
+          "Times New Roman",
+          serif;
+        color: var(--ink);
+        background: var(--bg);
+      }
+      .notice {
+        margin: 0;
+        padding: 8px 16px;
+        background: #fff4d6;
+        border-bottom: 1px solid #f0dca0;
+        font: 600 13px/1.4 system-ui, sans-serif;
+        text-align: center;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 14px 24px;
+        background: #fff;
+        border-bottom: 1px solid var(--line);
+        font-family: system-ui, sans-serif;
+      }
+      header b {
+        font-size: 17px;
+      }
+      nav {
+        display: flex;
+        gap: 18px;
+        font-size: 14px;
+      }
+      nav a {
+        color: var(--ink);
+        text-decoration: none;
+      }
+      nav a:hover,
+      nav a:focus-visible {
+        text-decoration: underline;
+      }
+      .hero {
+        padding: 72px 24px 56px;
+        text-align: center;
+        background: linear-gradient(180deg, #f3e6e4, var(--bg));
+      }
+      .hero h1 {
+        margin: 0 0 12px;
+        font-size: clamp(30px, 5vw, 48px);
+        line-height: 1.15;
+      }
+      .hero p {
+        max-width: 640px;
+        margin: 0 auto;
+        color: var(--muted);
+        font-size: 18px;
+      }
+      main {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 24px 20px 96px;
+      }
+      h2 {
+        margin: 48px 0 8px;
+        font-size: 26px;
+      }
+      .tag {
+        margin: 28px 0 8px;
+        font: 600 12px/1 system-ui, sans-serif;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--muted);
+      }
+      .tag code {
+        text-transform: none;
+        letter-spacing: 0;
+      }
+      [data-mk-embed] {
+        margin: 0 0 8px;
+      }
+      .open-map {
+        display: inline-block;
+        margin-top: 24px;
+        padding: 12px 22px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fff;
+        font: 600 16px/1 system-ui, sans-serif;
+        text-decoration: none;
+      }
+      footer {
+        padding: 32px 20px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font: 13px/1.5 system-ui, sans-serif;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <p class="notice" role="note">
+      Test page for MapKing widgets (iPad size). Not an official race or event
+      site; the copy is placeholder text.
+    </p>
+
+    <header>
+      <b>Race weekend</b>
+      <nav aria-label="Main">
+        <a href="#schedule">Schedule</a>
+        <a href="#getting-there">Getting there</a>
+        <!-- Map-first: the nav link opens the live map at iPad size
+             (data-mk-size="tablet"). Without the script it is a plain link. -->
+        <a
+          href="https://mapking-widgets.vercel.app/freedom-250-gran-prix/home-map"
+          data-mk-open="/home-map"
+          data-mk-size="tablet"
+          >Live Map</a
+        >
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Find your way around the track</h1>
+      <p>
+        Gates, grandstands, food and the schedule, on one live map. Placeholder
+        copy for testing the MapKing iPad-size widget on a site that is not
+        MapKing's own domain.
+      </p>
+      <a
+        class="open-map"
+        href="https://mapking-widgets.vercel.app/freedom-250-gran-prix/home-map"
+        data-mk-open="/home-map"
+        data-mk-size="tablet"
+        >Open the live map</a
+      >
+    </section>
+
+    <main>
+      <h2 id="schedule">Schedule</h2>
+      <p>
+        Practice runs in the morning, qualifying after lunch and the main race
+        in the late afternoon. Times are placeholders; the live map has the
+        current schedule.
+      </p>
+
+      <h2 id="getting-there">Getting there</h2>
+      <p>
+        Plan to arrive early. Shuttles run from the main parking areas, and the
+        gates open well before the first session.
+      </p>
+      <p>
+        The side tab on the right edge of this page is the iPad-size widget
+        from the experience's config (Studio side tab
+        <code>f250-ipad-side-tab</code>). On a desktop window of at least
+        1300×880 it opens the iPad screen; smaller windows fall back to phone
+        size; on a real iPad it opens full screen in two panes.
+      </p>
+    </main>
+
+    <footer>
+      MapKing widget test host · placeholder content · not affiliated with any
+      race or event organizer.
+    </footer>
+
+    <!-- once, before </body>, on every page (Studio's install snippet) -->
+    <script
+      async
+      src="https://mapking-widgets.vercel.app/v1/widget.js"
+      data-experience="freedom-250-gran-prix"
+    ></script>
+  </body>
+</html>
