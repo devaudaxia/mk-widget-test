@@ -129,6 +129,20 @@
           data-mk-open="/home-map"
           >Live Map</a
         >
+        <!-- New: Studio nav links (data-mk-widget). Start page, size, colours
+             and font come from Studio; nothing else on the link. -->
+        <a
+          href="https://mapking-widgets.vercel.app/visit-milwaukee/home-map"
+          data-mk-open
+          data-mk-widget="new-nav-event-font"
+          >Map (new)</a
+        >
+        <a
+          href="https://mapking-widgets.vercel.app/visit-milwaukee/all-areas"
+          data-mk-open
+          data-mk-widget="new-nav-page-font"
+          >Areas (new)</a
+        >
       </nav>
     </header>
 
@@ -206,6 +220,34 @@
         The side tab on the right edge of this page is the fourth widget: the
         Studio side tab <code>visit-milwaukee-live-map-side-tab</code>. It
         comes from the experience's config, not from this page's markup.
+      </p>
+
+      <h2 id="new">New: button look from Studio</h2>
+      <p>
+        Each launcher below has its own colours and label font, set in Studio
+        (Launcher › Button look). Nothing about them is in this page's
+        markup: changing them in Studio updates this page in a few minutes.
+      </p>
+      <p class="tag">New floating · own colours</p>
+      <p>
+        Bottom left: yellow button, navy text, red icon, system font.
+      </p>
+      <p class="tag">New side tab · page font</p>
+      <p>
+        Right edge: green tab; label and CLOSE in this page's own font
+        (Georgia).
+      </p>
+      <p class="tag">New side tab · event font</p>
+      <p>Left edge: white tab, navy text, orange icon, Oswald from Event settings.</p>
+      <p class="tag">New nav link · start page + event font</p>
+      <p>
+        "Map (new)" in the header: orange, white text, the event's uploaded
+        font (Mongoose). Opens the Live Map, the start page chosen in Studio.
+      </p>
+      <p class="tag">New nav link · page font</p>
+      <p>
+        "Areas (new)" in the header: navy, white text, the link's own font.
+        Opens All Areas, the start page chosen in Studio.
       </p>
     </main>
 
